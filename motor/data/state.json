@@ -37,7 +37,8 @@
       "cómo calcular la rentabilidad real del delivery por sucursal",
       "tiempo de espera del repartidor en delivery",
       "tiempo offline de la tienda en apps de delivery",
-      "cómo definir umbrales de alerta en delivery multi-sucursal"
+      "cómo definir umbrales de alerta en delivery multi-sucursal",
+      "entrega de turno en delivery multi-sucursal"
     ]
   },
   "published": [
@@ -565,6 +566,21 @@
       "pathIt": "/it/blog/brand-virtuale-delivery",
       "titleIt": "Brand virtuale nel delivery: ordini incrementali o cannibalizzazione?",
       "descriptionIt": "Guida al brand virtuale di delivery: framework P&L in 3 domande per sapere se aggiunge ordini incrementali rentabili o cannibalizza tu cocina."
+    },
+    {
+      "slug": "entrega-turno-delivery-multi-sucursal",
+      "destino": "control-room",
+      "keyword": "entrega de turno en delivery multi-sucursal",
+      "date": "2026-11-29",
+      "title": "Entrega de turno en delivery multi-sucursal: qué pasar (y qué no)",
+      "description": "La entrega de turno en delivery no es un resumen: son 5 cosas que viven en una pantalla. Pedidos en riesgo, alertas vivas, estado por local y la próxima decisión.",
+      "path": "/blog/entrega-turno-delivery-multi-sucursal",
+      "pathEn": "/en/blog/shift-handoff-multi-location-delivery",
+      "titleEn": "Shift Handoff for Multi-Location Delivery: What to Pass On",
+      "descriptionEn": "A shift handoff in multi-location delivery isn't a shift summary—it's the next decision and who owns it. The 5 things to pass on, and what to leave out.",
+      "pathIt": "/it/blog/passaggio-turno-delivery-multi-sede",
+      "titleIt": "Passaggio di turno nel delivery multi-sede: cosa consegnare (e cosa no)",
+      "descriptionIt": "Il passaggio di turno nel delivery multi-sede non è un riassunto: sono 5 cose che stanno in una schermata. Ecco cosa consegnare e cosa lasciare fuori."
     }
   ]
 }
