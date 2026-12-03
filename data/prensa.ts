@@ -1,6 +1,7 @@
 /**
  * Notas de prensa / "Hablan de nosotros".
- * Orden: más reciente primero. El primero del array es el featured del hub.
+ * Orden: más reciente primero. El primero del array es el featured del hub
+ * (usa coverImage). El resto muestra el logo del medio.
  */
 
 type Localized = { es: string; en: string; it: string };
@@ -12,8 +13,10 @@ export type NotaPrensa = {
   /** Fecha ISO YYYY-MM-DD */
   date: string;
   href: string;
-  /** Portada local (og:image del medio, hosteada en /assets/prensa). */
-  coverImage: string;
+  /** Portada editorial — solo la nota featured. */
+  coverImage?: string;
+  /** Logo del medio (cards no featured). */
+  outletLogo?: string;
   title: Localized;
   excerpt: Localized;
 };
@@ -41,7 +44,7 @@ export const prensa: NotaPrensa[] = [
     outlet: "La Nación",
     date: "2026-11-30",
     href: "https://www.lanacion.com.ar/economia/negocios/la-startup-argentina-que-busca-hacer-rentable-el-delivery-para-los-restaurantes-nid30112026/",
-    coverImage: "/assets/prensa/lanacion-rentable.webp",
+    outletLogo: "/assets/prensa/logos/lanacion.svg",
     title: {
       es: "La startup argentina que busca hacer rentable el delivery para los restaurantes",
       en: "The Argentine startup making delivery profitable for restaurants",
@@ -58,7 +61,7 @@ export const prensa: NotaPrensa[] = [
     outlet: "iProUP",
     date: "2026-11-25",
     href: "https://www.iproup.com/startups/73266-pimenton-ayuda-a-restaurantes-a-escalar-en-apps-de-delivery-y-llega-a-12-paises",
-    coverImage: "/assets/prensa/iproup-12-paises.webp",
+    outletLogo: "/assets/prensa/logos/iproup.svg",
     title: {
       es: "Startup argentina ayuda a restaurantes a ganar más con apps de delivery: llegó a 12 países",
       en: "Argentine startup helps restaurants earn more from delivery apps — now in 12 countries",
@@ -75,7 +78,7 @@ export const prensa: NotaPrensa[] = [
     outlet: "DBiz",
     date: "2026-11-20",
     href: "https://dbiz.today/Empresas/Servicios/El_delivery_no_es_una_opcion_es_otro_negocio_la_estrategia_de_Pimenton_para_optimizar_apps_gastronomicas_a_nivel_global",
-    coverImage: "/assets/prensa/dbiz-otro-negocio.webp",
+    outletLogo: "/assets/prensa/logos/dbiz.webp",
     title: {
       es: "El delivery no es una opción, es otro negocio: la estrategia de Pimentón a nivel global",
       en: "Delivery isn't optional — it's another business: Pimentón's global strategy",
@@ -92,7 +95,7 @@ export const prensa: NotaPrensa[] = [
     outlet: "iProfesional",
     date: "2026-11-12",
     href: "https://www.iprofesional.com/negocios/468979-argentinos-lograron-que-los-restaurantes-ganen-mas-plata-con-el-delivery",
-    coverImage: "/assets/prensa/iprofesional-tres-argentinos.webp",
+    outletLogo: "/assets/prensa/logos/iprofesional.webp",
     title: {
       es: "Tres argentinos encontraron la forma para que restaurantes ganen más plata con el delivery",
       en: "Three Argentines found a way for restaurants to make more money from delivery",
@@ -109,7 +112,7 @@ export const prensa: NotaPrensa[] = [
     outlet: "eltrece",
     date: "2026-10-27",
     href: "https://www.eltrecetv.com.ar/cucinare/2026/10/27/la-parrilla-de-palermo-que-aposto-por-las-dark-kitchens-y-las-convirtio-en-un-negocio-de-90000-pedidos-por-mes/",
-    coverImage: "/assets/prensa/eltrece-dark-kitchens.webp",
+    outletLogo: "/assets/prensa/logos/eltrece.webp",
     title: {
       es: "La parrilla de Palermo que apostó por las dark kitchens y las convirtió en un negocio de 90.000 pedidos por mes",
       en: "The Palermo grill that bet on dark kitchens — and turned them into 90,000 orders a month",

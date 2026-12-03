@@ -16,8 +16,8 @@ function formatDate(iso: string, lang: "es" | "en" | "it"): string {
 }
 
 /**
- * Hub de prensa con el mismo lenguaje visual del blog:
- * grid crema, cards blancas con portada, primera nota featured en desktop.
+ * Hub de prensa: la primera card es featured con foto editorial;
+ * el resto muestra el logo del medio sobre fondo suave.
  */
 export function PrensaGrid() {
   const { lang } = useLanguage();
@@ -27,7 +27,7 @@ export function PrensaGrid() {
     <section className="bg-pimenton-bg px-[5%] pb-24 pt-6 sm:px-16 sm:pb-28 lg:px-24">
       <div className="mx-auto grid w-full max-w-[1120px] gap-[18px] md:grid-cols-[1.2fr_1fr] md:items-stretch">
         {prensa.map((nota, i) => {
-          const featured = i === 0;
+          const featured = i === 0 && Boolean(nota.coverImage);
           return (
             <a
               key={nota.id}
@@ -38,21 +38,29 @@ export function PrensaGrid() {
                 featured ? "md:row-span-2" : ""
               }`}
             >
-              <div
-                className={`relative w-full overflow-hidden bg-pimenton-bg-soft ${
-                  featured ? "aspect-[16/10] md:aspect-[16/11]" : "aspect-[16/10]"
-                }`}
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={nota.coverImage}
-                  alt=""
-                  width={1200}
-                  height={750}
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                  loading={featured ? "eager" : "lazy"}
-                />
-              </div>
+              {featured ? (
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-pimenton-bg-soft md:aspect-[16/11]">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={nota.coverImage}
+                    alt=""
+                    width={1200}
+                    height={750}
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                    loading="eager"
+                  />
+                </div>
+              ) : (
+                <div className="relative flex aspect-[16/7] w-full items-center justify-center bg-pimenton-bg-soft px-10 py-8 sm:px-12">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={nota.outletLogo}
+                    alt={nota.outlet}
+                    className="max-h-12 w-auto max-w-[220px] object-contain opacity-90 transition-opacity duration-300 group-hover:opacity-100 sm:max-h-14"
+                    loading="lazy"
+                  />
+                </div>
+              )}
               <div className="flex flex-1 flex-col gap-3 px-[26px] pb-7 pt-1">
                 <div className="text-[13px] font-medium text-pimenton-text-muted">
                   <span className="font-bold text-pimenton-accent">{nota.outlet}</span>
