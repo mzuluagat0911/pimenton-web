@@ -34,6 +34,7 @@ import {
   type SizeId,
 } from "@/data/consultationForm";
 import { sendLead } from "@/lib/leads";
+import { trackOpenAIEvent } from "@/lib/analytics";
 import { Highlight, splitHighlight } from "@/components/ui-custom/Highlight";
 import {
   useCopy,
@@ -962,6 +963,7 @@ export function ConsultationForm() {
         return;
       }
       submittedRef.current = true;
+      trackOpenAIEvent("lead_created");
       const link = buildWhatsappLink(snap, lang);
       window.open(link, "_blank", "noopener,noreferrer");
       dispatch({ type: "next" });

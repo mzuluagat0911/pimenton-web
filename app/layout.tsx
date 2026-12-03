@@ -6,6 +6,7 @@ import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { LanguageProvider } from "@/components/i18n/LanguageContext";
 import { WhatsAppFab } from "@/components/layout/WhatsAppFab";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
+import { OpenAIPixel } from "@/components/analytics/OpenAIPixel";
 import { SITE_URL } from "@/lib/site";
 import { GOOGLE_SITE_VERIFICATION } from "@/lib/analytics";
 import { LOCALES, OG_LOCALES, siteMeta, type Locale } from "@/lib/i18n";
@@ -195,6 +196,7 @@ export default async function RootLayout({
             __html: JSON.stringify(siteJsonLd).replace(/</g, "\\u003c"),
           }}
         />
+        <OpenAIPixel />
         <LanguageProvider initialLang={lang}>
           <GoogleAnalytics />
           <SmoothScroll />
