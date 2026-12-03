@@ -884,6 +884,47 @@ export const copy = {
       button: { es: "Hablemos", en: "Let's talk", it: "Parliamone" },
     },
   },
+  // Prensa / "Hablan de nosotros"
+  prensa: {
+    hub: {
+      eyebrow: {
+        es: "Hablan de nosotros",
+        en: "In the press",
+        it: "Parlano di noi",
+      },
+      heading: {
+        es: "Lo que dicen los medios de Pimentón",
+        en: "What the media says about Pimentón",
+        it: "Cosa dicono i media di Pimentón",
+      },
+      lead: {
+        es: "Notas y entrevistas en La Nación, iProfesional, iProUP y más. Cómo ayudamos a restaurantes a hacer rentable el delivery.",
+        en: "Coverage in La Nación, iProfesional, iProUP and more. How we help restaurants make delivery profitable.",
+        it: "Copertura su La Nación, iProfesional, iProUP e altri. Come aiutiamo i ristoranti a rendere redditizio il delivery.",
+      },
+    },
+    readCta: { es: "Leer nota", en: "Read article", it: "Leggi l'articolo" },
+    externalHint: {
+      es: "abre en una pestaña nueva",
+      en: "opens in a new tab",
+      it: "si apre in una nuova scheda",
+    },
+    cta: {
+      heading: {
+        es: "¿Querés ser la próxima historia?",
+        en: "Want to be the next story?",
+        it: "Vuoi essere la prossima storia?",
+      },
+      headingAccent: { es: "próxima", en: "next", it: "prossima" },
+      description: {
+        es: "Cada nota nace de resultados reales con restaurantes.\nHablemos del tuyo.",
+        en: "Every piece comes from real results with restaurants.\nLet's talk about yours.",
+        it: "Ogni pezzo nasce da risultati reali con i ristoranti.\nParliamo del tuo.",
+      },
+      button: { es: "Hablemos", en: "Let's talk", it: "Parliamone" },
+      href: "/contacto",
+    },
+  },
   nav: {
     menu: { es: "Menu", en: "Menu", it: "Menu" },
     close: { es: "Cerrar", en: "Close", it: "Chiudi" },
@@ -907,6 +948,10 @@ export const copy = {
       },
       { label: { es: "Insights", en: "Insights", it: "Insights" }, href: "/insights" },
       { label: { es: "Blog", en: "Blog", it: "Blog" }, href: "/blog" },
+      {
+        label: { es: "Hablan de nosotros", en: "In the press", it: "Parlano di noi" },
+        href: "/prensa",
+      },
       { label: { es: "Nuestro equipo", en: "Our team", it: "Il nostro team" }, href: "/equipo" },
       { label: { es: "FAQ", en: "FAQ", it: "FAQ" }, href: "/faq" },
       { label: { es: "Contacto", en: "Contact", it: "Contatti" }, href: "/contacto" },
@@ -998,6 +1043,10 @@ export const copy = {
       },
       { label: { es: "Insights", en: "Insights", it: "Insights" }, href: "/insights" },
       { label: { es: "Blog", en: "Blog", it: "Blog" }, href: "/blog" },
+      {
+        label: { es: "Hablan de nosotros", en: "In the press", it: "Parlano di noi" },
+        href: "/prensa",
+      },
       { label: { es: "Equipo", en: "Team", it: "Team" }, href: "/equipo" },
       { label: { es: "FAQ", en: "FAQ", it: "FAQ" }, href: "/faq" },
       { label: { es: "Contacto", en: "Contact", it: "Contatti" }, href: "/contacto" },

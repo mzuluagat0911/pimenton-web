@@ -16,6 +16,7 @@ const STATIC_PATHS = [
   "/equipo",
   "/casos",
   "/insights",
+  "/prensa",
 ] as const;
 
 interface BlogPost {
