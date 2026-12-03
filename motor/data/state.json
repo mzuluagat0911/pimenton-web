@@ -18,7 +18,8 @@
       "pedidos incrementales delivery",
       "reembolsos y cancelaciones en apps de delivery",
       "cómo aumentar la recompra en delivery",
-      "marca virtual delivery"
+      "marca virtual delivery",
+      "P&L delivery restaurante"
     ],
     "control-room": [
       "qué indicadores revisar delivery multi-sucursal",
@@ -581,6 +582,21 @@
       "pathIt": "/it/blog/passaggio-turno-delivery-multi-sede",
       "titleIt": "Passaggio di turno nel delivery multi-sede: cosa consegnare (e cosa no)",
       "descriptionIt": "Il passaggio di turno nel delivery multi-sede non è un riassunto: sono 5 cose che stanno in una schermata. Ecco cosa consegnare e cosa lasciare fuori."
+    },
+    {
+      "slug": "pl-delivery-restaurante-plantilla",
+      "destino": "pimenton",
+      "keyword": "P&L delivery restaurante",
+      "date": "2026-12-03",
+      "title": "P&L delivery restaurante: la plantilla línea por línea que dice si el canal paga",
+      "description": "Arma el P&L de tu delivery línea por línea: comisión, food cost real, packaging, promos, ads y ops. Ejemplo numérico cerrado y fórmula de contribución.",
+      "path": "/blog/pl-delivery-restaurante-plantilla",
+      "pathEn": "/en/blog/delivery-pnl-template-restaurant",
+      "titleEn": "How to Build Your Delivery P&L Line by Line",
+      "descriptionEn": "Build a complete delivery P&L for your restaurant, line by line, with a worked example and contribution formula to see if each order actually pays.",
+      "pathIt": "/it/blog/pl-delivery-ristorante-riga-per-riga",
+      "titleIt": "P&L del delivery per ristoranti: il modello riga per riga",
+      "descriptionIt": "Come costruire il P&L completo del delivery: commissione, packaging, food cost reale, promo e contribuzione. Esempio numerico e template riga per riga."
     }
   ]
 }
