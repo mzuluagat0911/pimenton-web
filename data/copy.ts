@@ -949,7 +949,7 @@ export const copy = {
       { label: { es: "Insights", en: "Insights", it: "Insights" }, href: "/insights" },
       { label: { es: "Blog", en: "Blog", it: "Blog" }, href: "/blog" },
       {
-        label: { es: "Hablan de nosotros", en: "In the press", it: "Parlano di noi" },
+        label: { es: "Prensa", en: "Press", it: "Stampa" },
         href: "/prensa",
       },
       { label: { es: "Nuestro equipo", en: "Our team", it: "Il nostro team" }, href: "/equipo" },
@@ -1044,7 +1044,7 @@ export const copy = {
       { label: { es: "Insights", en: "Insights", it: "Insights" }, href: "/insights" },
       { label: { es: "Blog", en: "Blog", it: "Blog" }, href: "/blog" },
       {
-        label: { es: "Hablan de nosotros", en: "In the press", it: "Parlano di noi" },
+        label: { es: "Prensa", en: "Press", it: "Stampa" },
         href: "/prensa",
       },
       { label: { es: "Equipo", en: "Team", it: "Team" }, href: "/equipo" },
