@@ -17,7 +17,7 @@ function formatDate(iso: string, lang: "es" | "en" | "it"): string {
 
 /**
  * Hub de prensa: la primera card es featured con foto editorial;
- * el resto muestra el logo del medio sobre fondo suave.
+ * el resto muestra el logo del medio sobre blanco (masthead).
  */
 export function PrensaGrid() {
   const { lang } = useLanguage();
@@ -51,12 +51,12 @@ export function PrensaGrid() {
                   />
                 </div>
               ) : (
-                <div className="relative flex aspect-[16/7] w-full items-center justify-center bg-pimenton-bg-soft px-10 py-8 sm:px-12">
+                <div className="relative flex aspect-[16/5] w-full items-center justify-center border-b border-pimenton-border bg-pimenton-surface px-10 py-7 sm:px-12">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={nota.outletLogo}
                     alt={nota.outlet}
-                    className="max-h-12 w-auto max-w-[220px] object-contain opacity-90 transition-opacity duration-300 group-hover:opacity-100 sm:max-h-14"
+                    className="max-h-11 w-auto max-w-[200px] object-contain opacity-90 transition-opacity duration-300 group-hover:opacity-100 sm:max-h-12"
                     loading="lazy"
                   />
                 </div>
