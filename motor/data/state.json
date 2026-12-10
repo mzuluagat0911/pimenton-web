@@ -19,7 +19,8 @@
       "reembolsos y cancelaciones en apps de delivery",
       "cómo aumentar la recompra en delivery",
       "marca virtual delivery",
-      "P&L delivery restaurante"
+      "P&L delivery restaurante",
+      "restaurante offline en apps de delivery"
     ],
     "control-room": [
       "qué indicadores revisar delivery multi-sucursal",
@@ -597,6 +598,21 @@
       "pathIt": "/it/blog/pl-delivery-ristorante-riga-per-riga",
       "titleIt": "P&L del delivery per ristoranti: il modello riga per riga",
       "descriptionIt": "Come costruire il P&L completo del delivery: commissione, packaging, food cost reale, promo e contribuzione. Esempio numerico e template riga per riga."
+    },
+    {
+      "slug": "restaurante-offline-apps-delivery",
+      "destino": "pimenton",
+      "keyword": "restaurante offline en apps de delivery",
+      "date": "2026-12-10",
+      "title": "Restaurante offline en apps de delivery: cuánto cuesta el tiempo invisible",
+      "description": "Estar offline en apps de delivery cuesta ventas hoy y posición mañana. Aprende a medir tu uptime y traducir cada hora invisible a dinero perdido.",
+      "path": "/blog/restaurante-offline-apps-delivery",
+      "pathEn": "/en/blog/restaurant-offline-delivery-apps-downtime-cost",
+      "titleEn": "Restaurant Offline on Delivery Apps: What Downtime Really Costs",
+      "descriptionEn": "Every hour your restaurant is offline on Rappi, Uber Eats or DoorDash costs real sales. Learn to measure uptime and recover lost revenue.",
+      "pathIt": "/it/blog/ristorante-offline-app-delivery",
+      "titleIt": "Ristorante offline sulle app di delivery: quanto costa il tempo invisibile",
+      "descriptionIt": "Ogni ora offline sulle app di delivery è fatturato perso e peggior posizionamento. Scopri come misurare l'uptime e tradurlo in denaro con una mini-calcolatrice."
     }
   ]
 }
