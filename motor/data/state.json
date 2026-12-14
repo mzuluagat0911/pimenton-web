@@ -40,7 +40,8 @@
       "tiempo de espera del repartidor en delivery",
       "tiempo offline de la tienda en apps de delivery",
       "cómo definir umbrales de alerta en delivery multi-sucursal",
-      "entrega de turno en delivery multi-sucursal"
+      "entrega de turno en delivery multi-sucursal",
+      "ajustes y reembolsos en delivery multi-sucursal"
     ]
   },
   "published": [
@@ -613,6 +614,21 @@
       "pathIt": "/it/blog/ristorante-offline-app-delivery",
       "titleIt": "Ristorante offline sulle app di delivery: quanto costa il tempo invisibile",
       "descriptionIt": "Ogni ora offline sulle app di delivery è fatturato perso e peggior posizionamento. Scopri come misurare l'uptime e tradurlo in denaro con una mini-calcolatrice."
+    },
+    {
+      "slug": "ajustes-reembolsos-delivery-multisucursal",
+      "destino": "control-room",
+      "keyword": "ajustes y reembolsos en delivery multi-sucursal",
+      "date": "2026-12-14",
+      "title": "Ajustes y reembolsos en delivery multi-sucursal: cómo medirlos y frenar la fuga de margen",
+      "description": "Medí ajustes y reembolsos por sucursal, detectá la causa raíz (faltantes, ítem equivocado, demora) y bajá la fuga de margen con un playbook claro.",
+      "path": "/blog/ajustes-reembolsos-delivery-multisucursal",
+      "pathEn": "/en/blog/refunds-adjustments-multi-location-delivery",
+      "titleEn": "Order Adjustments and Refunds in Multi-Location Delivery: Measure and Cut Margin Loss",
+      "descriptionEn": "A refund is an operational signal, not a fight with the app. Learn to measure, compare by location and cut margin loss from adjustments and refunds.",
+      "pathIt": "/it/blog/rettifiche-rimborsi-delivery-multi-sede",
+      "titleIt": "Rettifiche e rimborsi nel delivery multi-sede: come misurarli",
+      "descriptionIt": "Rettifiche e rimborsi nel delivery non sono un reclamo: sono un segnale. Scopri come misurarli per sede, trovare la causa e proteggere il margine."
     }
   ]
 }
