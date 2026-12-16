@@ -20,7 +20,8 @@
       "cómo aumentar la recompra en delivery",
       "marca virtual delivery",
       "P&L delivery restaurante",
-      "restaurante offline en apps de delivery"
+      "restaurante offline en apps de delivery",
+      "tiempo de preparación en apps de delivery"
     ],
     "control-room": [
       "qué indicadores revisar delivery multi-sucursal",
@@ -629,6 +630,21 @@
       "pathIt": "/it/blog/rettifiche-rimborsi-delivery-multi-sede",
       "titleIt": "Rettifiche e rimborsi nel delivery multi-sede: come misurarli",
       "descriptionIt": "Rettifiche e rimborsi nel delivery non sono un reclamo: sono un segnale. Scopri come misurarli per sede, trovare la causa e proteggere il margine."
+    },
+    {
+      "slug": "tiempo-de-preparacion-apps-delivery",
+      "destino": "pimenton",
+      "keyword": "tiempo de preparación en apps de delivery",
+      "date": "2026-12-16",
+      "title": "Tiempo de preparación en apps de delivery: ranking, cancelaciones y margen",
+      "description": "El tiempo de preparación en apps de delivery es una variable de P&L y de algoritmo. Aprende a calibrarlo por franja para proteger ranking, rating y margen.",
+      "path": "/blog/tiempo-de-preparacion-apps-delivery",
+      "pathEn": "/en/blog/prep-time-delivery-apps",
+      "titleEn": "Prep Time in Delivery Apps: Ranking, Cancellations and Margin",
+      "descriptionEn": "Prep time is a P&L lever and an algorithm input. Learn how to calibrate it by daypart to protect ranking, cut cancellations and defend margin.",
+      "pathIt": "/it/blog/tempo-preparazione-app-delivery",
+      "titleIt": "Tempo di preparazione nelle app di delivery: ranking, cancellazioni e margine",
+      "descriptionIt": "Il tempo di preparazione è una leva di P&L e una variabile algoritmica. Scopri come calibrarlo per fascia oraria per proteggere ranking, rating e margine."
     }
   ]
 }
