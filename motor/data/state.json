@@ -42,7 +42,8 @@
       "tiempo offline de la tienda en apps de delivery",
       "cómo definir umbrales de alerta en delivery multi-sucursal",
       "entrega de turno en delivery multi-sucursal",
-      "ajustes y reembolsos en delivery multi-sucursal"
+      "ajustes y reembolsos en delivery multi-sucursal",
+      "cómo convertir quejas de delivery en acciones operativas"
     ]
   },
   "published": [
@@ -645,6 +646,21 @@
       "pathIt": "/it/blog/tempo-preparazione-app-delivery",
       "titleIt": "Tempo di preparazione nelle app di delivery: ranking, cancellazioni e margine",
       "descriptionIt": "Il tempo di preparazione è una leva di P&L e una variabile algoritmica. Scopri come calibrarlo per fascia oraria per proteggere ranking, rating e margine."
+    },
+    {
+      "slug": "convertir-quejas-delivery-acciones-operativas",
+      "destino": "control-room",
+      "keyword": "cómo convertir quejas de delivery en acciones operativas",
+      "date": "2026-12-20",
+      "title": "Cómo convertir quejas de delivery en acciones operativas por sucursal",
+      "description": "Clasificá las quejas de delivery por causa operativa, asigná dueño y umbral, y convertí cada rating bajo en un playbook por sucursal. Guía práctica.",
+      "path": "/blog/convertir-quejas-delivery-acciones-operativas",
+      "pathEn": "/en/blog/delivery-complaints-into-operational-actions",
+      "titleEn": "Turn Delivery Complaints Into Operational Actions by Location",
+      "descriptionEn": "Build an operational taxonomy of delivery complaints, assign an owner and threshold to each one, and turn low ratings into a per-location action plan.",
+      "pathIt": "/it/blog/reclami-delivery-azioni-operative",
+      "titleIt": "Come trasformare i reclami del delivery in azioni operative per sede",
+      "descriptionIt": "Classifica i reclami del delivery per causa operativa, assegna un responsabile e una soglia per sede e trasforma le recensioni in playbook concreti."
     }
   ]
 }

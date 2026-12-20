@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Cómo convertir quejas de delivery en acciones operativas por sucursal</title>
+    <meta name="description" content="Clasificá las quejas de delivery por causa operativa, asigná dueño y umbral, y convertí cada rating bajo en un playbook por sucursal. Guía práctica." />
+    <meta name="keywords" content="cómo convertir quejas de delivery en acciones operativas, clasificar quejas de delivery por causa operativa, cómo leer las reseñas del delivery para operar, patrones de quejas recurrentes en delivery multi-sucursal, convertir rating bajo en plan de acción por local, taxonomía de quejas de pedidos delivery, cómo saber qué sucursal genera más quejas de delivery" />
+    <link rel="canonical" href="https://www.pimenton.io/blog/convertir-quejas-delivery-acciones-operativas" />
+    <link rel="alternate" hreflang="es" href="https://www.pimenton.io/blog/convertir-quejas-delivery-acciones-operativas" />
+    <link rel="alternate" hreflang="en" href="https://www.pimenton.io/en/blog/delivery-complaints-into-operational-actions" />
+    <link rel="alternate" hreflang="it" href="https://www.pimenton.io/it/blog/reclami-delivery-azioni-operative" />
+    <link rel="alternate" hreflang="x-default" href="https://www.pimenton.io/blog/convertir-quejas-delivery-acciones-operativas" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Cómo convertir quejas de delivery en acciones operativas por sucursal" />
+    <meta property="og:description" content="Clasificá las quejas de delivery por causa operativa, asigná dueño y umbral, y convertí cada rating bajo en un playbook por sucursal. Guía práctica." />
+    <meta property="og:url" content="https://www.pimenton.io/blog/convertir-quejas-delivery-acciones-operativas" />
+    <meta property="og:image" content="https://www.pimenton.io/assets/blog-covers/cover-dining-bags.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Cómo convertir quejas de delivery en acciones operativas por sucursal" />
+    <meta name="twitter:description" content="Clasificá las quejas de delivery por causa operativa, asigná dueño y umbral, y convertí cada rating bajo en un playbook por sucursal. Guía práctica." />
+    <meta name="twitter:image" content="https://www.pimenton.io/assets/blog-covers/cover-dining-bags.jpg" />
+    <meta name="theme-color" content="#E84B3C" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      !function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");
+      oaiq("init",{pixelId:"UveSzKJqnw47BoL88zofmm",debug:true});
+    </script>
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "De la queja al arreglo: cómo convertir quejas de delivery en acciones operativas por sucursal",
+      "description": "Clasificá las quejas de delivery por causa operativa, asigná dueño y umbral, y convertí cada rating bajo en un playbook por sucursal. Guía práctica.",
+      "inLanguage": "es",
+      "author": {
+            "@type": "Organization",
+            "name": "Control Room by Pimentón",
+            "url": "https://www.pimenton.io/es"
+      },
+      "publisher": {
+            "@type": "Organization",
+            "name": "Pimentón",
+            "logo": {
+                  "@type": "ImageObject",
+                  "url": "https://www.pimenton.io/assets/blog-covers/cover-dining-bags.jpg"
+            }
+      },
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "mainEntityOfPage": "https://www.pimenton.io/blog/convertir-quejas-delivery-acciones-operativas",
+      "image": "https://www.pimenton.io/assets/blog-covers/cover-dining-bags.jpg"
+}
+    </script>
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+            {
+                  "@type": "Question",
+                  "name": "¿Cómo clasifico las quejas de mis clientes de delivery?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Usá una taxonomía cerrada por causa operativa, no por emoción: comida fría, faltantes, demora, cobro y empaque. Traducí el comentario del cliente a una de esas categorías para poder contarlas, compararlas entre locales y accionarlas."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "¿Cómo sé qué sucursal está generando las malas reseñas?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Normalizá por volumen midiendo quejas cada 100 pedidos, no en total, y cruzá categoría por sucursal para encontrar concentraciones. Mirá la tendencia de varias semanas: tres semanas subiendo indican un proceso roto en ese local, no mala suerte."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "¿Cuántas quejas del mismo tipo son normales y cuándo es un problema?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Medí tu base real durante cuatro semanas para saber cuál es tu nivel habitual por categoría y local. El umbral de alerta se pone por encima de esa variación normal —por ejemplo el doble del promedio o una tendencia creciente— y debe ser el mismo para todas las sucursales."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "¿Qué quejas dependen del restaurante y cuáles del canal o repartidor?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dependen de la operación los faltantes, la comida fría por espera en mostrador, la demora de cocina, los cobros mal cargados y el empaque que no sella. Dependen del canal el tiempo de tránsito y las reasignaciones. Hay una zona gris compartida, como el empaque en trayectos largos, que se gestiona con datos y sin culpar a la plataforma."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "¿Cada cuánto debería revisar las quejas por local?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Una revisión semanal por sucursal alcanza para ver patrones sin reaccionar a cada reseña suelta. Las categorías que crucen su umbral se llevan al standup para activar el playbook y, la semana siguiente, se verifica si la acción movió el número."
+                  }
+            }
+      ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+            {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Inicio",
+                  "item": "https://www.pimenton.io/es"
+            },
+            {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Blog",
+                  "item": "https://www.pimenton.io/blog"
+            },
+            {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "De la queja al arreglo: cómo convertir quejas de delivery en acciones operativas por sucursal",
+                  "item": "https://www.pimenton.io/blog/convertir-quejas-delivery-acciones-operativas"
+            }
+      ]
+}
+    </script>
+    <style>
+      :root {
+        --accent:#E84B3C; --ink:#0F0F0E; --muted:#6B6967; --line:#E8DCC7;
+        --bg:#FAF1E3; --card:#FFFFFF; --measure:720px; --topbar:rgba(250,241,227,.88);
+        --cta-bg:#0F0F0E; --logo-filter:none;
+      }
+      .theme-control-room {
+        --ink:#FAF1E3; --muted:rgba(250,241,227,.68); --line:rgba(255,255,255,.12);
+        --bg:#0F0F0E; --card:#1A1A18; --topbar:rgba(15,15,14,.92); --cta-bg:#1A1A18;
+        --logo-filter:none;
+      }
+      * { box-sizing:border-box; }
+      html { scroll-behavior:smooth; }
+      body {
+        margin:0;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        color:var(--ink); background:var(--bg); line-height:1.7;
+        -webkit-font-smoothing:antialiased;
+      }
+      a { color:inherit; }
+      .wrap { max-width:var(--measure); margin:0 auto; padding:0 24px; }
+      .topbar { position:sticky; top:0; z-index:50; background:var(--topbar); backdrop-filter:saturate(150%) blur(10px); border-bottom:1px solid var(--line); }
+      .topbar-inner { max-width:1120px; margin:0 auto; padding:14px 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+      .brand img { height:28px; width:auto; display:block; filter:var(--logo-filter); }
+      .topnav { display:flex; align-items:center; gap:22px; font-size:14px; font-weight:500; }
+      .topnav a { text-decoration:none; color:var(--muted); transition:color .2s; }
+      .topnav a:hover { color:var(--ink); }
+      .lang { display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; }
+      .lang a { padding:4px 10px; font-size:12px; font-weight:600; text-decoration:none; color:var(--muted); }
+      .lang a.active { background:var(--ink); color:var(--bg); }
+      @media (max-width:640px){ .topnav .hide-sm{ display:none; } }
+      article { padding:56px 0 40px; }
+      .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+      .eyebrow::before { content:""; width:6px; height:6px; border-radius:50%; background:var(--accent); }
+      h1 { font-weight:700; font-size:clamp(2.2rem,5.5vw,3.2rem); line-height:1.08; letter-spacing:-.02em; margin:18px 0 20px; }
+      .lead-answer { font-size:1.18rem; line-height:1.6; color:var(--ink); border-left:3px solid var(--accent); padding:4px 0 4px 20px; margin:0 0 12px; font-weight:500; }
+      .byline { color:var(--muted); font-size:14px; margin-bottom:28px; }
+      article h2 { font-weight:700; font-size:clamp(1.45rem,3vw,1.85rem); line-height:1.2; margin:44px 0 12px; letter-spacing:-.015em; }
+      article h3 { font-size:1.08rem; font-weight:700; margin:26px 0 6px; }
+      article p { margin:0 0 18px; }
+      article ul, article ol { margin:0 0 18px; padding-left:22px; }
+      article li { margin:8px 0; }
+      article strong { font-weight:700; }
+      .callout { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 24px; margin:28px 0; }
+      .callout p:last-child { margin-bottom:0; }
+      .faq details { border-bottom:1px solid var(--line); padding:6px 0; }
+      .faq summary { cursor:pointer; font-weight:600; padding:14px 0; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:16px; }
+      .faq summary::-webkit-details-marker { display:none; }
+      .faq summary::after { content:"+"; color:var(--accent); font-size:1.4rem; line-height:1; }
+      .faq details[open] summary::after { content:"–"; }
+      .faq details p { margin:0 0 16px; color:var(--muted); }
+      .cta { margin:48px 0 8px; background:var(--cta-bg); color:#FAF1E3; border-radius:18px; padding:34px 30px; text-align:center; border:1px solid var(--line); }
+      .cta h2 { color:#FAF1E3; margin:0 0 10px; font-size:clamp(1.5rem,3vw,2rem); }
+      .cta p { color:rgba(250,241,227,.75); margin:0 auto 22px; max-width:46ch; }
+      .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:14px 26px; border-radius:999px; transition:transform .15s,opacity .2s; }
+      .btn:hover { transform:translateY(-1px); opacity:.95; }
+      footer { border-top:1px solid var(--line); margin-top:40px; padding:30px 0 50px; }
+      .foot { max-width:1120px; margin:0 auto; padding:0 24px; display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; align-items:center; color:var(--muted); font-size:14px; }
+      .foot a { color:var(--muted); text-decoration:none; }
+      .foot a:hover { color:var(--ink); }
+    </style>
+    <link rel="stylesheet" href="/blog/visuals.css" />
+  </head>
+  <body class="theme-control-room">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/es" aria-label="Pimentón">
+          <img src="/assets/logos/principal/logo-blanco.webp" alt="Pimentón" width="160" height="40" />
+        </a>
+        <nav class="topnav" aria-label="Principal">
+          <a class="hide-sm" href="/es">Inicio</a>
+          <a href="/blog">Blog</a>
+          <a class="hide-sm" href="https://wa.me/5491140425909?text=Hola%2C%20quiero%20una%20consultor%C3%ADa%20gratuita%20de%20delivery%20con%20Piment%C3%B3n">WhatsApp</a>
+          <span class="lang" role="group" aria-label="Idioma / Language / Lingua">
+            <a class="active" href="/blog/convertir-quejas-delivery-acciones-operativas" hreflang="es">ES</a>
+            <a class="" href="/en/blog/delivery-complaints-into-operational-actions" hreflang="en">EN</a>
+            <a class="" href="/it/blog/reclami-delivery-azioni-operative" hreflang="it">IT</a>
+          </span>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="wrap">
+        <article>
+          <p class="eyebrow">Control Room · Ops</p>
+          <h1>De la queja al arreglo: cómo convertir quejas de delivery en acciones operativas por sucursal</h1>
+          <p class="lead-answer"><p>Convertir quejas de delivery en acciones operativas significa dejar de leerlas como feedback de reputación y empezar a clasificarlas por <strong>causa operativa</strong>: comida fría, faltantes, demora, cobro y empaque. Cada categoría se asigna a un dueño (cocina, despacho, caja), se le fija un umbral de alerta y se conecta a un playbook por sucursal. Así una reseña de 1 estrella deja de ser un comentario para contestar y se vuelve una tarea concreta en el turno correcto.</p></p>
+          <p class="byline">Por Control Room · 2026-12-20 · 5 min de lectura</p>
+<div class="blog-visuals-lead" data-blog-visuals="lead">
+<figure class="blog-cover" data-blog-visuals="lead">
+  <img src="/assets/blog-covers/cover-dining-bags.jpg" alt="Bolsas de delivery en el salón" width="1200" height="800" loading="eager" />
+  <figcaption>El canal convive con el salón.</figcaption>
+</figure>
+<div class="blog-stats" data-blog-visuals="lead">
+    <div class="blog-stat"><b>10'</b><span>standup diario, no una reunión eterna</span></div>
+    <div class="blog-stat"><b>3</b><span>capas: diario, weekly, war room</span></div>
+    <div class="blog-stat"><b>1</b><span>tablero. El resto es ruido</span></div>
+</div>
+<figure class="blog-chart blog-chart--bars" data-blog-visuals="lead">
+  <p class="chart-kicker">Ritual de ops</p>
+  <figcaption>Qué se mira cada mañana (y en qué orden)</figcaption>
+  <div class="bars">
+    <div class="bar-row is-accent">
+      <div class="bar-meta"><span>Cancelaciones / 86</span><b>1º</b></div>
+      <div class="bar-track"><span class="bar-fill seg-0" style="width:90%"></span></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-meta"><span>Tiempo de prep</span><b>2º</b></div>
+      <div class="bar-track"><span class="bar-fill seg-1" style="width:75%"></span></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-meta"><span>Conectividad / stock</span><b>3º</b></div>
+      <div class="bar-track"><span class="bar-fill seg-2" style="width:62%"></span></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-meta"><span>Ticket y mix</span><b>4º</b></div>
+      <div class="bar-track"><span class="bar-fill seg-3" style="width:50%"></span></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-meta"><span>Ads y ranking</span><b>5º</b></div>
+      <div class="bar-track"><span class="bar-fill seg-4" style="width:38%"></span></div>
+    </div>
+  </div>
+  <p class="chart-note">Si el tablero no cabe en una pantalla, no se usa. Cinco indicadores, dueño, umbral, decisión.</p>
+</figure>
+</div><!-- /blog-visuals-lead -->
+
+<p>La mayoría del contenido sobre quejas de delivery responde una sola pregunta: <em>¿qué le contesto al cliente?</em>. Plantillas, tono amable, gestión de reputación. Útil, pero incompleto. La pregunta que mueve la operación es otra: <strong>¿qué le contesto a mi cocina, a mi despacho y a mi sucursal?</strong>. Una queja no es un problema de imagen; es una señal de dónde se rompió el pedido. Si la leés como causa operativa, cada reseña te dice qué arreglar y quién debe arreglarlo.</p><h2>Por qué una taxonomía operativa cambia todo</h2><p>Una <strong>taxonomía de quejas de pedidos delivery</strong> es una lista cerrada de categorías por causa raíz, no por emoción del cliente. El cliente escribe "pésimo servicio"; vos necesitás saber si llegó frío, si faltó un ítem o si tardó 70 minutos. Sin esa traducción, las quejas se acumulan como ruido y nadie las acciona.</p><p>Cinco categorías cubren la enorme mayoría de los casos en delivery:</p><ul><li><strong>Comida fría / mala temperatura:</strong> tiempo de espera en mostrador, empaque térmico, orden de preparación.</li><li><strong>Faltantes o pedido incompleto:</strong> error de armado, picking, control de salida.</li><li><strong>Demora:</strong> cocina saturada, falta de sincronización con el retiro, aceptación de pedidos sin capacidad real.</li><li><strong>Cobro / precio:</strong> diferencias de carta, promos mal cargadas, ítems agotados cobrados.</li><li><strong>Empaque dañado o derramado:</strong> sellado, elección de packaging, cómo se entrega al repartidor.</li></ul><p>Clasificar <strong>por causa operativa</strong> y no por estrellas es lo que permite comparar locales sin inventar criterios distintos cada semana.</p><h2>Cada categoría necesita un dueño, un umbral y un playbook</h2><p>Una categoría sin responsable es una queja que nadie toca. Por eso cada tipo de problema se arma con tres piezas:</p><ol><li><strong>Dueño:</strong> quién responde por esa causa. Comida fría y demora suelen ser de cocina/expedición; faltantes, de armado; cobro, de caja/carga de menú.</li><li><strong>Umbral:</strong> cuántas quejas del mismo tipo por local, por semana, disparan acción. No es cero (algo de ruido siempre hay); es una línea clara que separa normal de problema.</li><li><strong>Playbook:</strong> la acción concreta cuando se cruza el umbral. Ejemplo: si "faltantes" supera el umbral en una sucursal, se activa doble check de bolsa antes de sellar durante una semana y se revisa el resultado.</li></ol><p>Así es como se <strong>convierte un rating bajo en un plan de acción por local</strong>: no reaccionás reseña por reseña, reaccionás cuando un patrón cruza un límite que vos definiste.</p><h3>Cómo fijar el umbral sin inventar</h3><p>Empezá midiendo tu base real cuatro semanas. Si una sucursal promedia 2 quejas de "empaque" por semana, ese es tu piso normal. El umbral de alerta se pone por encima de esa variación habitual —por ejemplo, el doble del promedio o una tendencia que sube tres semanas seguidas—. Lo importante no es el número perfecto, sino que sea <strong>el mismo para todas las sucursales</strong>, para poder compararlas.</p><figure class="blog-figure" data-blog-visuals="mid">
+  <img src="/assets/reseñas/background-resenas.webp" alt="Gestión de reseñas y rating" width="1200" height="800" loading="lazy" />
+  <figcaption>El rating se gana en el pase.</figcaption>
+</figure>
+          <h2>Separar lo que depende del restaurante de lo que depende del canal</h2><p>No todas las quejas son tuyas, y pretender que lo son quema al equipo. La clave es atribuir con neutralidad, sin culpar a la app ni al repartidor por reflejo:</p><ul><li><strong>Atribuibles a la operación:</strong> comida fría por espera en mostrador, faltantes, demora de cocina, cobros mal cargados, empaque que no sella bien.</li><li><strong>Atribuibles al canal / logística:</strong> demora del repartidor en zona, reasignaciones, tiempo de tránsito largo por distancia.</li><li><strong>Zona gris (compartida):</strong> comida fría cuando el pedido salió a tiempo pero el tránsito fue largo, o empaque que aguanta mal un trayecto extenso.</li></ul><p>La app es el canal que te trae demanda; si algo falla ahí, el foco sigue siendo tu decisión: qué empaque usar, cuándo tener el pedido listo, cuántos pedidos aceptar en pico. Medir la atribución te dice <strong>qué podés arreglar vos esta semana</strong> y qué tenés que gestionar con el canal con datos en la mano, sin drama.</p><h2>Cómo saber qué sucursal genera más quejas</h2><p>En multi-sucursal, el promedio general miente. Un local puede arrastrar el rating de toda la marca mientras los demás están sanos. Para encontrar <strong>qué sucursal genera más quejas de delivery</strong>:</p><ul><li>Normalizá por volumen: no mires quejas totales, mirá quejas cada 100 pedidos. Un local grande con más quejas absolutas puede estar mejor que uno chico.</li><li>Cruzá categoría × sucursal: buscás concentraciones. "Faltantes" disparado en un solo local es un problema de armado puntual, no de la marca.</li><li>Mirá la tendencia, no la foto: una semana mala pasa; tres semanas subiendo es un proceso roto.</li></ul><p>Ese cruce es lo que revela <strong>patrones de quejas recurrentes</strong>: el mismo tipo de problema, en el mismo local, repetido. Ahí está el arreglo real.</p><h2>De la reseña de 1 estrella a la acción en el turno</h2><p>El recorrido completo se ve así: llega la reseña → se clasifica en una de las cinco categorías → se suma al conteo del local → si cruza el umbral, se activa el playbook con su dueño → se revisa en el próximo standup si la acción movió el número. No es gestión de reputación; es un ciclo de mejora que termina en cocina o despacho, en un turno concreto.</p><div class="callout"><p><strong>Control Room</strong> es la mesa de control operativa de Pimentón: clasifica las quejas por causa, las cruza por sucursal y te avisa cuándo un patrón supera el umbral, para que cada rating bajo termine en una acción con dueño y no en un comentario más. Si operás delivery multi-sucursal y querés dejar de leer reseñas a ciegas, escribinos por <a href="https://wa.me/5491140425909">WhatsApp</a>.</p></div><h2>Errores comunes al accionar quejas</h2><ul><li><strong>Responder sin clasificar:</strong> contestás al cliente, cerrás el caso y perdés el dato operativo.</li><li><strong>Mirar solo el rating global:</strong> esconde qué local y qué causa están fallando.</li><li><strong>Umbral cero:</strong> tratar cada queja como emergencia agota al equipo y diluye las reales.</li><li><strong>Culpar al canal por defecto:</strong> sin separar atribución, arreglás lo que no depende de vos y dejás tu proceso igual.</li><li><strong>No cerrar el loop:</strong> activás un playbook y nunca revisás si bajó la queja. La acción sin seguimiento no cuenta.</li></ul><p>Leer las reseñas del delivery para operar no es un ejercicio de imagen: es convertir texto suelto en una lista corta de arreglos priorizados por sucursal. El villano nunca es la app; es operar sin datos.</p>
+          <h2 id="faq">Preguntas frecuentes</h2>
+          <div class="faq">
+            <details>
+              <summary>¿Cómo clasifico las quejas de mis clientes de delivery?</summary>
+              <p>Usá una taxonomía cerrada por causa operativa, no por emoción: comida fría, faltantes, demora, cobro y empaque. Traducí el comentario del cliente a una de esas categorías para poder contarlas, compararlas entre locales y accionarlas.</p>
+            </details>
+            <details>
+              <summary>¿Cómo sé qué sucursal está generando las malas reseñas?</summary>
+              <p>Normalizá por volumen midiendo quejas cada 100 pedidos, no en total, y cruzá categoría por sucursal para encontrar concentraciones. Mirá la tendencia de varias semanas: tres semanas subiendo indican un proceso roto en ese local, no mala suerte.</p>
+            </details>
+            <details>
+              <summary>¿Cuántas quejas del mismo tipo son normales y cuándo es un problema?</summary>
+              <p>Medí tu base real durante cuatro semanas para saber cuál es tu nivel habitual por categoría y local. El umbral de alerta se pone por encima de esa variación normal —por ejemplo el doble del promedio o una tendencia creciente— y debe ser el mismo para todas las sucursales.</p>
+            </details>
+            <details>
+              <summary>¿Qué quejas dependen del restaurante y cuáles del canal o repartidor?</summary>
+              <p>Dependen de la operación los faltantes, la comida fría por espera en mostrador, la demora de cocina, los cobros mal cargados y el empaque que no sella. Dependen del canal el tiempo de tránsito y las reasignaciones. Hay una zona gris compartida, como el empaque en trayectos largos, que se gestiona con datos y sin culpar a la plataforma.</p>
+            </details>
+            <details>
+              <summary>¿Cada cuánto debería revisar las quejas por local?</summary>
+              <p>Una revisión semanal por sucursal alcanza para ver patrones sin reaccionar a cada reseña suelta. Las categorías que crucen su umbral se llevan al standup para activar el playbook y, la semana siguiente, se verifica si la acción movió el número.</p>
+            </details>
+          </div>
+          <div class="cta">
+            <h2>¿Quieres ver tu delivery con claridad?</h2>
+            <p>Escríbenos por WhatsApp. Revisamos qué está rompiendo el ritmo multi-sucursal y qué mover primero.</p>
+            <a class="btn" href="https://wa.me/5491140425909?text=Hola%2C%20quiero%20una%20consultor%C3%ADa%20gratuita%20de%20delivery%20con%20Piment%C3%B3n" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="foot">
+        <p>© 2026 Pimentón</p>
+        <p><a href="/es">Inicio</a> · <a href="/blog">Blog</a> · <a href="https://wa.me/5491140425909?text=Hola%2C%20quiero%20una%20consultor%C3%ADa%20gratuita%20de%20delivery%20con%20Piment%C3%B3n">WhatsApp</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
