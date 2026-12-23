@@ -21,7 +21,8 @@
       "marca virtual delivery",
       "P&L delivery restaurante",
       "restaurante offline en apps de delivery",
-      "tiempo de preparación en apps de delivery"
+      "tiempo de preparación en apps de delivery",
+      "métricas de delivery para restaurantes"
     ],
     "control-room": [
       "qué indicadores revisar delivery multi-sucursal",
@@ -661,6 +662,21 @@
       "pathIt": "/it/blog/reclami-delivery-azioni-operative",
       "titleIt": "Come trasformare i reclami del delivery in azioni operative per sede",
       "descriptionIt": "Classifica i reclami del delivery per causa operativa, assegna un responsabile e una soglia per sede e trasforma le recensioni in playbook concreti."
+    },
+    {
+      "slug": "metricas-delivery-restaurantes-kpis",
+      "destino": "pimenton",
+      "keyword": "métricas de delivery para restaurantes",
+      "date": "2026-12-23",
+      "title": "Métricas de delivery para restaurantes: los KPIs que miden rentabilidad",
+      "description": "Guía de métricas de delivery para restaurantes: KPIs de salud financiera, crecimiento y operación con fórmulas, benchmarks LATAM+USA y un semáforo de diagnóstico.",
+      "path": "/blog/metricas-delivery-restaurantes-kpis",
+      "pathEn": "/en/blog/delivery-metrics-restaurants-kpis",
+      "titleEn": "Delivery Metrics for Restaurants: The KPIs That Tell You If It's Profitable",
+      "descriptionEn": "The delivery KPIs every restaurant must track, organized in 3 decision levels, with formulas, LATAM+USA benchmarks and a 7-metric diagnostic traffic light.",
+      "pathIt": "/it/blog/metriche-delivery-ristoranti-kpi",
+      "titleIt": "Metriche di delivery per ristoranti: i KPI che dicono se è redditizio",
+      "descriptionIt": "Scopri quali metriche di delivery guardare nel tuo ristorante, con formule semplici, benchmark LATAM+USA e un semaforo diagnostico di 7 KPI."
     }
   ]
 }
